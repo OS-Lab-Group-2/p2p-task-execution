@@ -238,7 +238,6 @@ send myprogram.c -lm -O2 -- inputfile.txt 42
 ```
 
 ---
-
 ## Project File Structure
 
 ```
